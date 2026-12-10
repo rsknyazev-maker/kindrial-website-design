@@ -4,18 +4,18 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="description" content="Kindrial is a dedicated Phase 1 and early Phase 2a CRO for emerging biotech sponsors. Fixed scope, right-sized systems, and practical FDA trial execution." />
-  <meta name="keywords" content="Kindrial, CRO, Phase 1 CRO, early Phase 2a, clinical trial execution, biotech CRO, FDA trial" />
+  <meta name="description" content="Kindrial is a Phase 1 and Phase 2 CNS CRO for emerging biotech sponsors. Managed from the US, run at proven sites in Latin America. Fixed scope and FDA-compliant execution." />
+  <meta name="keywords" content="Kindrial, CRO, Phase 1 CRO, Phase 2 CRO, CNS CRO, Alzheimer clinical trials, Latin America clinical trials, Brazil clinical trials, FDA trial" />
   <meta name="author" content="Kindrial, Inc." />
-  <meta property="og:title" content="Kindrial — Phase 1 and early Phase 2a CRO" />
+  <meta property="og:title" content="Kindrial · Phase 1 and Phase 2 CNS CRO, US and Latin America" />
   <meta property="og:description" content="FDA-compliant early-phase trial execution for emerging biotech: dedicated oversight, fixed scope, right-sized systems, and disciplined cost control." />
   <meta property="og:type" content="website" />
   <meta property="og:url" content="https://www.kindrial.com/" />
   <meta property="og:site_name" content="Kindrial" />
   <meta name="twitter:card" content="summary_large_image" />
-  <meta name="twitter:title" content="Kindrial — Phase 1 & early Phase 2a CRO" />
+  <meta name="twitter:title" content="Kindrial · Phase 1 and Phase 2 CNS CRO, US and Latin America" />
   <meta name="twitter:description" content="Dedicated, fixed-scope early-phase trial execution for emerging biotech companies." />
-  <title>Kindrial — Phase 1 & early Phase 2a CRO</title>
+  <title>Kindrial · Phase 1 and Phase 2 CNS trials, US and Latin America</title>
   <script>document.documentElement.classList.add('js');</script>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -27,7 +27,7 @@
     "name": "Kindrial, Inc.",
     "url": "https://www.kindrial.com/",
     "email": "hello@kindrial.com",
-    "description": "Kindrial is a Phase 1 and early Phase 2a CRO for emerging biotech sponsors.",
+    "description": "Kindrial is a Phase 1 and Phase 2 CNS CRO for emerging biotech sponsors, with sites in Latin America.",
     "address": {"@type":"PostalAddress","streetAddress":"2660 NE 192nd Ter.","addressLocality":"Miami","addressRegion":"FL","postalCode":"33180","addressCountry":"US"}
   }
   </script>
@@ -259,7 +259,7 @@
     .faq-item.open .faq-q span:last-child { transform: rotate(45deg); }
     .faq-a { max-height: 0; overflow: hidden; transition: max-height 300ms var(--ease-in-out); }
     .faq-a p { margin: 0; padding: 0 24px 24px; color: var(--muted); max-width: 70ch; }
-    .faq-item.open .faq-a { max-height: 260px; }
+    .faq-item.open .faq-a { max-height: 360px; }
 
     .cta-panel { border-radius: var(--radius-lg); padding: 56px; background: var(--ink); color: var(--paper); display: grid; grid-template-columns: 1fr auto; align-items: end; gap: 32px; overflow: hidden; position: relative; }
     .cta-panel::before { content: ""; position: absolute; right: -130px; top: -160px; width: 400px; height: 400px; border-radius: 50%; background: radial-gradient(circle, rgba(198,242,74,.22), transparent 65%); }
@@ -312,6 +312,8 @@
     .modal-actions .btn { width: 100%; min-height: 48px; padding: 0 18px; border-radius: 14px; text-align: center; }
     .modal-actions .btn:disabled { cursor: wait; opacity: .64; transform: none; }
     .modal-note { grid-column: 1 / -1; margin-top: 0; color: rgba(15,15,15,.6); font-size: 12.5px; line-height: 1.45; }
+    .guide-note { grid-column: 1 / -1; border-radius: 12px; padding: 10px 13px; background: rgba(23,59,28,.08); color: var(--forest); font-size: 13px; font-weight: 700; }
+    .guide-note[hidden] { display: none; }
     .form-status { grid-column: 1 / -1; min-height: 20px; color: var(--forest); font-size: 13px; font-weight: 700; }
     .form-status.error { color: #8f2f1d; }
 
@@ -433,6 +435,20 @@
     .timeline-bar .planned { width: 64%; border: 1px dashed rgba(247,246,241,.45); background: transparent; }
     .lead-diagram { margin-top: 24px; border: 1px solid rgba(247,246,241,.16); border-radius: var(--radius); padding: 18px; background: rgba(247,246,241,.05); }
     .lead-diagram svg { width: 100%; height: auto; display: block; }
+
+    .ind-list { list-style: none; margin: 0; padding: 0; display: grid; gap: 9px; }
+    .ind-list li { display: flex; gap: 10px; color: var(--muted); font-size: 14px; line-height: 1.45; }
+    .ind-list li::before { content: ""; width: 6px; height: 6px; border-radius: 50%; background: var(--emph); margin-top: 7px; flex: 0 0 auto; }
+    .country-row { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; margin-top: 14px; }
+    .country { border: 1px solid var(--dark-line); border-radius: 999px; padding: 9px 15px; font-size: 13px; color: var(--dark-muted); }
+    .country strong { color: var(--paper); margin-right: 6px; }
+    .country.is-live { border-color: var(--lime); }
+    .country-note { font-size: 13px; color: var(--dark-muted); margin-left: 6px; }
+    /* Brazil section */
+    .stat-num { font-family: var(--serif); font-size: 56px; line-height: 1; letter-spacing: -.02em; margin-bottom: 10px; color: var(--lime); }
+    .brazil-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; margin-top: 14px; }
+    #brazil .deliver-grid .breach-box { min-height: 0; }
+    @media (max-width: 980px) { .brazil-grid { grid-template-columns: 1fr; } }
 
     /* Study-type capability chips */
     .study-types { margin-top: 28px; padding-top: 26px; border-top: 1px solid var(--line); }
@@ -593,11 +609,31 @@
       .field.compact { grid-column: 1 / -1; }
       .field { gap: 5px; }
       .field label { font-size: 10.5px; letter-spacing: .06em; }
-      .field input, .field textarea, .field select { min-height: 42px; border-radius: 12px; padding: 9px 12px; font-size: 14px; background: rgba(255,255,255,.78); }
+      .field input, .field textarea, .field select { min-height: 42px; border-radius: 12px; padding: 9px 12px; font-size: 16px; background: rgba(255,255,255,.78); }
       .field textarea { min-height: 78px; }
       .modal-actions { grid-template-columns: 1fr; gap: 9px; margin-top: 4px; }
       .modal-actions .btn { min-height: 46px; border-radius: 14px; font-size: 14px; }
       .modal-note { font-size: 11.5px; line-height: 1.4; margin-top: 8px; }
+    }
+    @media (max-width: 640px) {
+      .timeline-row { grid-template-columns: 1fr auto; grid-template-areas: "label status" "bar bar"; gap: 6px 12px; margin: 14px 0; }
+      .timeline-row > span:first-child { grid-area: label; }
+      .timeline-row > span:last-child { grid-area: status; text-align: right; }
+      .timeline-row .timeline-bar { grid-area: bar; }
+      .status-head { flex-wrap: wrap; }
+    }
+    /* Mobile section menu */
+    .nav { position: relative; }
+    .nav-actions { display: flex; align-items: center; gap: 8px; }
+    .nav-toggle { display: none; align-items: center; justify-content: center; min-height: 44px; padding: 0 14px; border-radius: 999px; border: 1px solid rgba(15,15,15,.16); background: rgba(255,255,255,.6); color: var(--ink); font-weight: 700; font-size: 13px; cursor: pointer; }
+    .nav-toggle:focus-visible { outline: none; box-shadow: var(--focus-ring); }
+    @media (max-width: 980px) {
+      .nav-toggle { display: inline-flex; }
+      .nav-links.open { display: flex; position: absolute; top: calc(100% + 8px); left: 0; right: 0; flex-direction: column; align-items: stretch; gap: 2px; padding: 8px; border: 1px solid rgba(15,15,15,.1); border-radius: 22px; background: rgba(247,246,241,.98); box-shadow: 0 18px 40px rgba(15,15,15,.16); font-size: 15px; }
+      .nav-links.open a { padding: 12px 14px; }
+    }
+    @media (max-width: 420px) {
+      .cta-long { display: none; }
     }
     @media (prefers-reduced-motion: reduce) {
       *, *::before, *::after {
@@ -619,32 +655,36 @@
     <div class="nav-wrap">
       <nav class="nav" aria-label="Primary navigation">
         <a href="#top" class="brand" aria-label="Kindrial home"><span class="mark"></span><span>Kindrial</span></a>
-        <div class="nav-links">
+        <div class="nav-links" id="navLinks">
           <a href="#offer">Offer</a>
+          <a href="#brazil">Latin America</a>
           <a href="#solutions">Solutions</a>
+          <a href="#cns">CNS</a>
           <a href="#workspace">Workspace</a>
           <a href="#team-model">Team</a>
-          <a href="#briefs">Briefs</a>
           <a href="#faq">FAQ</a>
         </div>
-        <button class="nav-cta" data-open-modal>Get Study-Fit Brief</button>
+        <div class="nav-actions">
+          <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="navLinks">Menu</button>
+          <button class="nav-cta" data-open-modal>Get <span class="cta-long">Study-Fit </span>Brief</button>
+        </div>
       </nav>
     </div>
 
     <header class="hero" id="top">
       <div class="wrap hero-grid">
         <div class="hero-content">
-          <div class="hero-kicker"><span class="dot"></span> Phase 1 &amp; early Phase 2a · Dedicated lead · Fixed scope</div>
-          <h1>Run early-phase trials without budget <em>surprises.</em></h1>
-          <p class="hero-copy">Kindrial helps emerging biotech sponsors run FDA-compliant Phase 1 and focused early Phase 2a studies with experienced clinical operators, right-sized systems, and disciplined scope control.</p>
+          <div class="hero-kicker"><span class="dot"></span> Phase 1 &amp; Phase 2 · CNS focus · US and Latin America</div>
+          <h1>Run Phase 1 and 2 CNS trials without budget <em>surprises.</em></h1>
+          <p class="hero-copy">Kindrial helps emerging biotech sponsors run FDA-compliant Phase 1 and Phase 2 studies in Alzheimer's, Parkinson's, multiple sclerosis and other CNS indications, managed from the US and run at proven sites in Latin America, starting with Brazil.</p>
           <div class="hero-actions">
             <button class="btn primary" data-open-modal>Request a Study-Fit Brief</button>
             <button class="btn secondary" type="button" data-open-modal="packageModal">See the package</button>
           </div>
           <div class="hero-pills" aria-label="Key claims">
-            <span class="pill" data-reveal data-stagger="1">One dedicated Trial Lead named in the SOW</span>
-            <span class="pill" data-reveal data-stagger="2">Fixed scope under written assumptions</span>
-            <span class="pill" data-reveal data-stagger="3">Right-sized vendors and systems</span>
+            <span class="pill">One dedicated Trial Lead named in the SOW</span>
+            <span class="pill">Fixed scope under written assumptions</span>
+            <span class="pill">One US contract, Latin American sites</span>
           </div>
         </div>
 
@@ -661,7 +701,7 @@
           <aside class="price-card" id="offer">
             <div class="price-top">
               <div>
-                <div class="price-label">Early-phase operating package</div>
+                <div class="price-label">Single-site Phase 1 CNS package</div>
                 <div class="price"><span class="price-pre">From</span><span class="price-num" data-count="1.95" data-decimals="2" data-prefix="$" data-suffix="M">$1.95M</span></div>
               </div>
               <div class="tag">No unapproved costs</div>
@@ -673,7 +713,7 @@
               <div class="included-row"><strong>Operations</strong><span>Monitoring, safety, PM</span></div>
               <div class="included-row"><strong>Systems</strong><span>Validated, right-sized</span></div>
             </div>
-            <div class="price-bottom">Typical fit: a single-site early-phase study, ~20 participants, simple dose schedule, routine safety monitoring. If your protocol requires more, we say so in the Study-Fit Brief — before the SOW is signed.</div>
+            <div class="price-bottom">Typical fit: a single-site Phase 1 study, ~20 participants, simple dose schedule, routine safety monitoring. Phase 2 studies are priced per protocol. If your study requires more, we say so in the Study-Fit Brief — before the SOW is signed.</div>
           </aside>
         </div>
       </div>
@@ -682,21 +722,50 @@
     <section class="proof-strip" aria-label="Operating model proof points">
       <div class="wrap proof-grid">
         <div class="proof-item"><strong>Dedicated execution</strong><span>Experienced clinical operators stay close to the study, not just the sales process.</span></div>
-        <div class="proof-item"><strong>IND and early-phase focus</strong><span>Operating support for studies where startup quality, safety flow, and clean data matter early.</span></div>
-        <div class="proof-item"><strong>Right-sized teams</strong><span>Specialists are assigned around protocol needs instead of bundled as unnecessary overhead.</span></div>
+        <div class="proof-item"><strong>CNS focus</strong><span>Alzheimer's, Parkinson's, multiple sclerosis and other neurological programs, where endpoints, imaging and biomarkers drive the timeline.</span></div>
+        <div class="proof-item"><strong>US contract, LatAm sites</strong><span>One US contract and project manager. Latin American sites run like your own US sites.</span></div>
         <div class="proof-item"><strong>One Trial Lead</strong><span>Single Trial Lead per study — contractual.</span></div>
       </div>
     </section>
 
     <main>
+      <section class="dark" id="brazil">
+        <div class="wrap">
+          <div class="section-head">
+            <h2 class="title">Run Latin America like one of your own <em>US sites.</em></h2>
+            <p class="section-copy">CNS trials stall on recruitment. Kindrial manages the study from the US and opens sites in Latin America where the protocol and patients fit. Brazil is our first and deepest network.</p>
+          </div>
+          <div class="deliver-grid">
+            <div class="breach-box"><div class="stat-num">~4 mo</div><p>Target from submission to first site activated in Brazil, on a clean file.</p></div>
+            <div class="breach-box"><div class="stat-num">85%+</div><p>Patient retention across 200+ trials run by our Brazilian partner (about 95% in Phase 1), with a dedicated nursing and patient support team.</p></div>
+            <div class="breach-box"><div class="stat-num">30</div><p>Active sites in our Brazilian partner's network, which has run 20+ neurology programs from Phase 1 to Phase 4.</p></div>
+            <div class="breach-box"><div class="stat-num">5</div><p>Alzheimer's sites already assessed in Brazil, with plasma p-tau217 testing and tau-PET access in São Paulo and Porto Alegre.</p></div>
+          </div>
+          <div class="country-row">
+            <span class="country is-live"><strong>Brazil</strong> ANVISA · partner network active</span>
+            <span class="country"><strong>Mexico</strong> COFEPRIS</span>
+            <span class="country"><strong>Argentina</strong> ANMAT</span>
+            <span class="country"><strong>Colombia</strong> INVIMA</span>
+            <span class="country"><strong>Chile</strong> ISP</span>
+            <span class="country-note">Countries beyond Brazil are selected per protocol in the Study-Fit Brief.</span>
+          </div>
+          <div class="brazil-grid">
+            <div class="breach-box"><strong>Why it behaves like a US site</strong><p>Brazil (ANVISA), Mexico (COFEPRIS) and Argentina (ANMAT) are ICH regulatory members. Colombia (INVIMA) is an ICH observer. FDA inspects foreign investigators under the same BIMO program as US ones. One ICH dossier, one protocol, one database, English-language TMF and monitoring reports.</p></div>
+            <div class="breach-box"><strong>No second dossier</strong><p>Each country needs its own regulator and ethics approval, but the FDA-reviewed ICH package travels. In Brazil, ANVISA's reliance pathway (RDC 945/2024) accepts it with no protocol rewrite, and our partner files and defends the local package.</p></div>
+            <div class="breach-box"><strong>One US counterparty</strong><p>You sign one US contract and work with one US project manager. Local monitors and recruitment staff can run as full service or inside your existing CRO structure. Site performance is reviewed every week, in writing.</p></div>
+            <div class="breach-box"><strong>Diversity that counts</strong><p>Latin American populations mix European, African and Amerindian ancestry. APOE risk and plasma p-tau217 behave differently across ancestries, so a Latin American arm tests your biomarker cut-off and immune response more broadly and supports a real Diversity Action Plan.</p></div>
+          </div>
+        </div>
+      </section>
+
       <section class="dark" id="scenarios">
         <div class="wrap">
-          <div class="section-head" data-reveal>
-            <h2 class="title">Where early-phase execution <em>breaks.</em></h2>
+          <div class="section-head">
+            <h2 class="title">Where CNS trial execution <em>breaks.</em></h2>
             <p class="section-copy">Four failure modes sponsors know too well — and the structural reason each one doesn't happen here.</p>
           </div>
 
-          <div class="carousel" data-reveal aria-roledescription="carousel" aria-label="Common failure modes and Kindrial's structural answer" tabindex="0">
+          <div class="carousel" aria-roledescription="carousel" aria-label="Common failure modes and Kindrial's structural answer" tabindex="0">
             <div class="carousel-viewport">
               <div class="carousel-track">
                 <article class="slide" role="group" aria-roledescription="slide" aria-label="1 of 4">
@@ -761,51 +830,90 @@
 
       <section id="deliver">
         <div class="wrap">
-          <div class="section-head" data-reveal>
+          <div class="section-head">
             <h2 class="title">Clinical <em>execution</em> without unnecessary CRO overhead.</h2>
-            <p class="section-copy">We focus the operating model around what makes an early-phase trial work: scope discipline, credible lead ownership, clean vendor orchestration, and fast sponsor decisions.</p>
+            <p class="section-copy">We focus the operating model around what makes a Phase 1 or Phase 2 CNS trial work: scope discipline, credible lead ownership, clean vendor orchestration, and fast sponsor decisions.</p>
           </div>
           <div class="deliver-grid">
-            <div class="deliver-card" data-reveal><div class="num">1</div><h3><em>Study-Fit</em> Brief</h3><p>A practical review of your synopsis, assumptions, risks, required vendors, and whether the fixed-scope path is realistic.</p></div>
-            <div class="deliver-card" data-reveal data-stagger="1"><div class="num">2</div><h3><em>Lean</em> SOW</h3><p>Written inclusions, exclusions, pass-through categories, timeline assumptions, and decision points before signature.</p></div>
-            <div class="deliver-card" data-reveal data-stagger="2"><div class="num">3</div><h3><em>Dedicated</em> execution</h3><p>A named Trial Lead coordinates startup, monitoring, vendor dependencies, safety workflows, and sponsor escalation.</p></div>
-            <div class="deliver-card" data-reveal data-stagger="3"><div class="num">4</div><h3>Visible <em>progress</em></h3><p>A live workspace shows milestones, blockers, owners, open decisions, and operational status without meeting theater.</p></div>
+            <div class="deliver-card"><div class="num">1</div><h3><em>Study-Fit</em> Brief</h3><p>A practical review of your synopsis, assumptions, risks, required vendors, and whether the fixed-scope path is realistic.</p></div>
+            <div class="deliver-card"><div class="num">2</div><h3><em>Lean</em> SOW</h3><p>Written inclusions, exclusions, pass-through categories, timeline assumptions, and decision points before signature.</p></div>
+            <div class="deliver-card"><div class="num">3</div><h3><em>Dedicated</em> execution</h3><p>A named Trial Lead coordinates startup, monitoring, vendor dependencies, safety workflows, and sponsor escalation.</p></div>
+            <div class="deliver-card"><div class="num">4</div><h3>Visible <em>progress</em></h3><p>A live workspace shows milestones, blockers, owners, open decisions, and operational status without meeting theater.</p></div>
           </div>
         </div>
       </section>
 
       <section id="solutions">
         <div class="wrap">
-          <div class="section-head" data-reveal>
-            <h2 class="title">Broad early-phase support, with deeper strength where trials get <em>complex.</em></h2>
-            <p class="section-copy">Kindrial supports a broad range of early-phase biotech programs, with particular strength in CNS, vaccines/immunology, and biomarker-rich studies.</p>
+          <div class="section-head">
+            <h2 class="title">Built for CNS trials, from first-in-human to <em>proof of concept.</em></h2>
+            <p class="section-copy">Kindrial focuses on CNS and neurodegenerative programs in Phase 1 and Phase 2, where endpoints, imaging, biomarkers and patient recruitment decide the timeline.</p>
           </div>
           <div class="solutions-grid">
-            <div class="solution-card" data-reveal><div class="solution-icon">HV</div><h3><em>Healthy-volunteer</em> Phase 1</h3><p>Clean early safety, dose-escalation, SAD/MAD, food-effect, PK/PD, and tolerability studies under clear assumptions.</p></div>
-            <div class="solution-card" data-reveal><div class="solution-icon">1B</div><h3><em>Focused</em> Phase 1b / early Phase 2a patient studies</h3><p>Small patient cohorts where trial leadership, site discipline, and vendor coordination matter more than CRO scale.</p></div>
-            <div class="solution-card" data-reveal><div class="solution-icon">CNS</div><h3><em>CNS</em> and neurodegenerative programs</h3><p>Alzheimer's, Parkinson's, cognitive, and biomarker-driven studies where protocol timing, imaging, and endpoint discipline are critical.</p></div>
-            <div class="solution-card" data-reveal><div class="solution-icon">IMM</div><h3><em>Vaccines</em>, immunology, and active immunotherapy</h3><p>Programs requiring immunogenicity sampling, safety follow-up, adjuvant handling, cold-chain logistics, and clean lab coordination.</p></div>
-            <div class="solution-card" data-reveal><div class="solution-icon">IMG</div><h3><em>Biomarker-</em> and imaging-enabled trials</h3><p>Studies with central labs, PET/MRI, specialty vendors, sample timing, data-transfer dependencies, and sponsor decision points.</p></div>
+            <div class="solution-card"><div class="solution-icon">HV</div><h3><em>Healthy-volunteer</em> Phase 1 for CNS compounds</h3><p>SAD/MAD, PK/PD, safety and tolerability studies, with CSF sampling and CNS safety assessments where the protocol needs them.</p></div>
+            <div class="solution-card"><div class="solution-icon">P2</div><h3><em>Phase 2</em> patient studies</h3><p>Phase 1b and Phase 2 proof-of-concept studies in patients, where site discipline, rater quality and vendor coordination matter more than CRO scale.</p></div>
+            <div class="solution-card"><div class="solution-icon">CNS</div><h3><em>Alzheimer's</em> and Parkinson's</h3><p>From preclinical, biomarker-positive participants (CDR 0) to symptomatic patients: cognitive and motor endpoints, rater training, and visit schedules built around the patient.</p></div>
+            <div class="solution-card"><div class="solution-icon">IMM</div><h3><em>Immunotherapy</em> for neurodegeneration</h3><p>Vaccines and antibodies against CNS targets: immunogenicity sampling, ARIA and safety follow-up, cold chain, and clean lab coordination.</p></div>
+            <div class="solution-card"><div class="solution-icon">IMG</div><h3><em>Biomarker</em> and imaging</h3><p>Plasma p-tau217 screening, amyloid and tau PET, MRI, CSF, central readers, sample timing, and data-transfer dependencies.</p></div>
           </div>
-          <div class="study-types" data-reveal>
-            <p class="study-types-lead">Study types we run within early phase</p>
+          <div class="study-types">
+            <p class="study-types-lead">Study types we run in Phase 1 and Phase 2</p>
             <ul class="chip-row">
               <li>SAD / MAD dose-escalation</li>
-              <li>Food-effect</li>
-              <li>Drug–drug interaction</li>
-              <li>QT / cardiac safety</li>
-              <li>Bioavailability / bioequivalence</li>
-              <li>Special-population PK (renal / hepatic)</li>
+              <li>Proof-of-concept in patients</li>
+              <li>CSF sampling and PK</li>
+              <li>Cognitive and motor scales</li>
+              <li>Amyloid / tau PET and MRI</li>
+              <li>Plasma and CSF biomarkers</li>
               <li>Immunogenicity sampling</li>
-              <li>Biomarker &amp; PK/PD</li>
+              <li>QT / cardiac safety</li>
             </ul>
+          </div>
+        </div>
+      </section>
+
+      <section id="cns">
+        <div class="wrap">
+          <div class="section-head">
+            <h2 class="title">CNS trials fail on details. We <em>plan</em> for them.</h2>
+            <p class="section-copy">Most CNS trial problems are known in advance: noisy endpoints, high screen failure, fragile participants, and complex imaging. Each one is built into the plan and the budget before the SOW is signed.</p>
+          </div>
+          <div class="role-grid">
+            <div class="role-card"><div class="role-icon">RTR</div><h3>Rater <em>quality</em></h3><p>Cognitive and motor scales (CDR, MMSE, ADAS-Cog, MDS-UPDRS) are only as good as the rater. Certified raters, calibration before first patient, the same rater per participant, and review for drift.</p></div>
+            <div class="role-card"><div class="role-icon">SF</div><h3>Screen failure <em>by design</em></h3><p>Biomarker-confirmed AD studies screen out most candidates. A plasma p-tau217 prescreen before PET or lumbar puncture cuts cost and patient burden, and the screen-fail rate is sized into every site plan.</p></div>
+            <div class="role-card"><div class="role-icon">SP</div><h3>Study <em>partners</em> and consent</h3><p>Many AD protocols need a study partner for CDR and safety reports, and some participants need capacity assessment or a legal representative. Retention depends on the caregiver as much as the patient.</p></div>
+            <div class="role-card"><div class="role-icon">MRI</div><h3>ARIA and <em>imaging</em> safety</h3><p>Amyloid-targeting therapies need a planned MRI schedule, central reading, APOE genotyping with a disclosure plan, and clear dosing rules when ARIA appears.</p></div>
+            <div class="role-card"><div class="role-icon">PET</div><h3>PET and CSF <em>logistics</em></h3><p>F-18 tracers decay in hours, so radiopharmacy, scanner slot and visit must line up. CSF results depend on tube type, handling time and freezing. We qualify sites for both before activation.</p></div>
+            <div class="role-card"><div class="role-icon">SAF</div><h3>CNS <em>safety</em> standards</h3><p>Prospective suicidality assessment (C-SSRS) as FDA recommends for CNS-active drugs, abuse-potential data where relevant, and visit schedules that respect older and fragile participants.</p></div>
+          </div>
+
+          <p class="study-types-lead" style="margin-top: 40px">Indication playbooks</p>
+          <div class="brief-grid">
+            <div class="solution-card"><div class="solution-icon">AD</div><h3><em>Alzheimer's</em> disease</h3><ul class="ind-list">
+              <li>Preclinical (CDR 0) to mild AD, confirmed by plasma p-tau217, amyloid or tau PET, or CSF</li>
+              <li>Endpoints matched to stage: PACC for preclinical, CDR-SB and ADAS-Cog for symptomatic</li>
+              <li>ARIA monitoring by MRI, APOE genotyping and a disclosure plan</li>
+              <li>Study partner engaged from screening to last visit</li>
+            </ul></div>
+            <div class="solution-card"><div class="solution-icon">PD</div><h3><em>Parkinson's</em> disease</h3><ul class="ind-list">
+              <li>MDS-UPDRS with a fixed OFF or ON medication state and dose timing at every visit</li>
+              <li>Cohorts defined by DaT-SPECT or alpha-synuclein seed amplification assay where the protocol needs it</li>
+              <li>Falls, orthostatic hypotension and sleep monitored as safety signals</li>
+              <li>Wearable and digital motor measures supported where used</li>
+            </ul></div>
+            <div class="solution-card"><div class="solution-icon">MS</div><h3><em>Multiple</em> sclerosis</h3><ul class="ind-list">
+              <li>EDSS by certified raters, with the examining neurologist kept separate from the treating one to protect the blind</li>
+              <li>Standardized MRI protocol and central reading for new T2 and gadolinium lesions</li>
+              <li>Clear relapse confirmation process with unscheduled visits</li>
+              <li>Infection and lab monitoring for immunomodulating therapies</li>
+            </ul></div>
           </div>
         </div>
       </section>
 
       <section class="dark" id="workspace">
         <div class="wrap workspace-wrap">
-          <div class="workspace-list" data-reveal>
+          <div class="workspace-list">
             <h2 class="title">Your trial <em>status</em> should not live in email chains.</h2>
             <p>The workspace is not sold as a gimmick. It is an operating layer for small sponsors who need visibility without building a large internal clinical operations team.</p>
             <div class="check">Milestones, blockers, owners, and due dates are visible in one place.</div>
@@ -820,7 +928,7 @@
             </div>
           </div>
 
-          <div class="screen" data-reveal aria-label="Sponsor Workspace mockup">
+          <div class="screen" aria-label="Sponsor Workspace mockup">
             <div class="screen-top"><span></span><span></span><span></span></div>
             <div class="screen-inner">
               <div class="status">
@@ -850,93 +958,44 @@
 
       <section id="team-model">
         <div class="wrap">
-          <div class="section-head" data-reveal>
+          <div class="section-head">
             <h2 class="title"><em>Experienced</em> people where the protocol needs them most.</h2>
             <p class="section-copy">The model is intentionally flexible: a focused study team is matched to the indication, operating complexity, vendor dependencies, and timeline.</p>
           </div>
 
-          <div class="team-intro" data-reveal>
+          <div class="team-intro">
             <div>
               <h3>How we <em>staff</em> your trial</h3>
-              <p>Kindrial maintains a vetted bench of experienced clinical operators — medical monitors, trial leads, CRAs, biostatisticians, regulatory consultants, and QA specialists — each with deep early-phase development experience. The team for your study is selected after scope is defined, based on indication, protocol complexity, geography, and timeline.</p>
+              <p>Kindrial maintains a vetted bench of experienced clinical operators — medical monitors, trial leads, CRAs, biostatisticians, regulatory consultants, and QA specialists — each with deep CNS and early-phase development experience. The team for your study is selected after scope is defined, based on indication, protocol complexity, geography, and timeline.</p>
             </div>
             <div>
               <h3>Named in the <em>SOW</em>, not on a slide</h3>
-              <p>Your Trial Lead is named in the SOW before signature. You review the CV and approve the assignment as part of contract execution, with specialists selected for protocol fit rather than availability alone.</p>
+              <p>Your Trial Lead is named in the SOW before signature. You review the CV and approve the assignment before signature. If the lead is reassigned without your approval, a fee credit and your termination right apply.</p>
             </div>
           </div>
 
           <div class="role-grid">
-            <div class="role-card" data-reveal><div class="role-icon">TL</div><h3>Trial <em>Lead</em></h3><p>Owns day-to-day execution, timeline control, vendor escalation, sponsor decisions, and issue resolution.</p></div>
-            <div class="role-card" data-reveal><div class="role-icon">MM</div><h3><em>Medical</em> Monitor</h3><p>Supports protocol-specific safety oversight, escalation pathways, and medical review expectations.</p></div>
-            <div class="role-card" data-reveal><div class="role-icon">CRA</div><h3><em>Clinical</em> Monitoring</h3><p>Monitoring strategy is matched to site count, risk profile, data flow, and protocol complexity.</p></div>
-            <div class="role-card" data-reveal><div class="role-icon">BIO</div><h3><em>Biostatistics</em></h3><p>Statistical input is scoped around early-phase needs: safety, descriptive outputs, DSMB support, and clean data review.</p></div>
-            <div class="role-card" data-reveal><div class="role-icon">REG</div><h3><em>Regulatory</em> & QA</h3><p>Regulatory and quality consultants are engaged for FDA-facing documents, vendor qualification, TMF readiness, and SOP alignment.</p></div>
-            <div class="role-card" data-reveal><div class="role-icon">EDC</div><h3><em>Data</em> and Systems</h3><p>EDC, eTMF, IRT, and safety reporting systems are selected per study using validated, 21 CFR Part 11-compliant platforms — sized to the protocol, not pre-bundled.</p></div>
+            <div class="role-card"><div class="role-icon">TL</div><h3>Trial <em>Lead</em></h3><p>Owns day-to-day execution, timeline control, vendor escalation, sponsor decisions, and issue resolution.</p></div>
+            <div class="role-card"><div class="role-icon">MM</div><h3><em>Medical</em> Monitor</h3><p>Supports protocol-specific safety oversight, escalation pathways, and medical review expectations.</p></div>
+            <div class="role-card"><div class="role-icon">CRA</div><h3><em>Clinical</em> Monitoring</h3><p>Monitoring strategy is matched to site count, risk profile, data flow, and protocol complexity.</p></div>
+            <div class="role-card"><div class="role-icon">BIO</div><h3><em>Biostatistics</em></h3><p>Statistical input is scoped around early-phase needs: safety, descriptive outputs, DSMB support, and clean data review.</p></div>
+            <div class="role-card"><div class="role-icon">REG</div><h3><em>Regulatory</em> & QA</h3><p>Regulatory and quality consultants are engaged for FDA-facing documents, vendor qualification, TMF readiness, and SOP alignment.</p></div>
+            <div class="role-card"><div class="role-icon">EDC</div><h3><em>Data</em> and Systems</h3><p>EDC, eTMF, IRT, and safety reporting systems are selected per study using validated, 21 CFR Part 11-compliant platforms — sized to the protocol, not pre-bundled.</p></div>
           </div>
 
-          <div class="notice" data-reveal>Named personnel, CVs, vendor assignments, and communication cadence are confirmed at proposal finalization. Consultants are engaged per protocol — selected for indication fit, not pre-packaged as overhead.</div>
-        </div>
-      </section>
-
-      <section class="dark" id="model">
-        <div class="wrap">
-          <div class="section-head" data-reveal>
-            <h2 class="title">Most CROs share your lead across <em>twelve trials.</em></h2>
-            <p class="section-copy">Kindrial's commercial model is built around direct attention as the core deliverable, not a decorative layer added during sales.</p>
-          </div>
-
-          <div class="model-grid">
-            <div class="breach-box" data-reveal>
-              <strong>Why the model holds</strong>
-              <p>Large CROs price lead time as a shared resource — utilization across many accounts is how the margin works. A dedicated lead per trial is structurally incompatible with that model. Kindrial is built around it from the start.</p>
-              <div class="lead-diagram" aria-label="One lead model comparison">
-                <svg viewBox="0 0 680 300" role="img" aria-labelledby="leadTitle leadDesc" xmlns="http://www.w3.org/2000/svg">
-                  <title id="leadTitle">Kindrial one-lead-one-trial model compared with shared portfolio model</title>
-                  <desc id="leadDesc">Left side shows one lead connected to one trial. Right side shows one lead split across many trials.</desc>
-                  <rect x="20" y="20" width="300" height="258" rx="20" fill="rgba(247,246,241,.06)" stroke="rgba(247,246,241,.18)"/>
-                  <rect x="360" y="20" width="300" height="258" rx="20" fill="rgba(247,246,241,.035)" stroke="rgba(247,246,241,.14)"/>
-                  <text x="46" y="58" fill="#f7f6f1" font-size="17" font-weight="700" letter-spacing="-.01em">Kindrial</text>
-                  <text x="386" y="58" fill="rgba(247,246,241,.72)" font-size="17" font-weight="700" letter-spacing="-.01em">Shared portfolio model</text>
-
-                  <path class="conn" d="M126 158 H214" stroke="#c6f24a" stroke-width="6" stroke-linecap="round"/>
-                  <circle class="conn-pulse" cx="126" cy="158" r="5" fill="#f7f6f1"/>
-                  <circle class="node node-lead" cx="92" cy="158" r="34" fill="#c6f24a"/>
-                  <text x="92" y="163" text-anchor="middle" fill="#0f0f0f" font-size="14" font-weight="800">Lead</text>
-                  <circle class="node node-trial" cx="248" cy="158" r="34" fill="rgba(247,246,241,.9)"/>
-                  <text x="248" y="163" text-anchor="middle" fill="#0f0f0f" font-size="14" font-weight="800">Trial</text>
-                  <text x="46" y="252" fill="rgba(247,246,241,.66)" font-size="13">One dedicated lead, one study.</text>
-
-                  <g class="rays" stroke="#F0997B" stroke-width="2.5" stroke-linecap="round" fill="none">
-                    <path d="M445 158 L512 91"/><path d="M445 158 L533 122"/><path d="M445 158 L540 158"/><path d="M445 158 L533 194"/><path d="M445 158 L512 225"/>
-                  </g>
-                  <g class="ray-dots" fill="rgba(247,246,241,.7)">
-                    <circle cx="512" cy="91" r="11"/><circle cx="533" cy="122" r="11"/><circle cx="540" cy="158" r="11"/><circle cx="533" cy="194" r="11"/><circle cx="512" cy="225" r="11"/>
-                  </g>
-                  <circle class="node node-shared" cx="445" cy="158" r="30" fill="rgba(247,246,241,.74)"/>
-                  <text x="445" y="163" text-anchor="middle" fill="#0f0f0f" font-size="13" font-weight="800">Lead</text>
-                  <text x="386" y="252" fill="rgba(247,246,241,.66)" font-size="13">One lead, attention split many ways.</text>
-                </svg>
-              </div>
-            </div>
-            <div class="attent-problem" data-reveal>
-              <p class="big">The common failure is not capability. It is attention.</p>
-              <p>It is rarely fraud. It is attention. Lead operators rotate. Junior people fill the gaps. You were sold an "A team" at bid; you have a "C team" by Month 4. This is a known and well-documented pattern in early-phase outsourcing.</p>
-              <p>Kindrial makes the Trial Lead a contractual operating assumption: named before signature, visible to the sponsor, and accountable for escalation.</p>
-            </div>
-          </div>
+          <div class="notice">Named personnel, CVs, vendor assignments, and communication cadence are confirmed at proposal finalization. Consultants are engaged per protocol — selected for indication fit, not pre-packaged as overhead.</div>
         </div>
       </section>
 
       <section id="faq">
         <div class="wrap">
-          <div class="section-head" data-reveal>
+          <div class="section-head">
             <h2 class="title"><em>Questions</em> sponsors usually ask first.</h2>
           </div>
-          <div class="faq" data-reveal>
+          <div class="faq">
             <div class="faq-item open">
-              <button class="faq-q" type="button" aria-expanded="true"><span>Is the $1.95M price universal?</span><span aria-hidden="true">+</span></button>
-              <div class="faq-a"><p>No. It is a price anchor for a clean, single-site early-phase study under written assumptions. If your study is more complex, the Study-Fit Brief identifies what changes the scope.</p></div>
+              <button class="faq-q" type="button" aria-expanded="true"><span>What does the $1.95M price cover?</span><span aria-hidden="true">+</span></button>
+              <div class="faq-a"><p>It covers a clean, single-site Phase 1 study under written assumptions. It is not a Phase 2 or multi-site price. If your study is more complex, the Study-Fit Brief identifies what changes the scope.</p></div>
             </div>
             <div class="faq-item">
               <button class="faq-q" type="button" aria-expanded="false"><span>What is included in the fixed scope?</span><span aria-hidden="true">+</span></button>
@@ -951,12 +1010,16 @@
               <div class="faq-a"><p>For a useful synopsis and basic assumptions, Kindrial targets a Study-Fit Brief within one business day after sufficient materials are received.</p></div>
             </div>
             <div class="faq-item">
-              <button class="faq-q" type="button" aria-expanded="false"><span>Can you support patient studies?</span><span aria-hidden="true">+</span></button>
-              <div class="faq-a"><p>Yes, if the protocol is focused and the operational burden is realistic. Patient recruitment, imaging, specialty labs, and site count may require separate scoping.</p></div>
+              <button class="faq-q" type="button" aria-expanded="false"><span>Do you run Phase 2 studies?</span><span aria-hidden="true">+</span></button>
+              <div class="faq-a"><p>Yes. Phase 1b and Phase 2 proof-of-concept studies in CNS patients are scoped per protocol. Site count, imaging, specialty labs and recruitment plan set the price, and the Study-Fit Brief shows it before signature.</p></div>
             </div>
             <div class="faq-item">
               <button class="faq-q" type="button" aria-expanded="false"><span>Why not use a traditional large CRO?</span><span aria-hidden="true">+</span></button>
-              <div class="faq-a"><p>Sometimes you should. Large infrastructure can be appropriate for broad, high-complexity trials. Kindrial is built for sponsors who need dedicated early-phase execution without paying for unnecessary structure.</p></div>
+              <div class="faq-a"><p>Sometimes you should. Large infrastructure can be appropriate for broad, high-complexity trials. Kindrial is built for sponsors who need dedicated Phase 1 and Phase 2 execution without paying for unnecessary structure.</p></div>
+            </div>
+            <div class="faq-item">
+              <button class="faq-q" type="button" aria-expanded="false"><span>Will FDA accept data from Latin American sites?</span><span aria-hidden="true">+</span></button>
+              <div class="faq-a"><p>Yes, when the study follows GCP and FDA can validate the data (21 CFR 312.120). Foreign investigators are inspected under the same FDA BIMO program as US sites. Each country still needs its own regulator and ethics approval. In Brazil, ANVISA's reliance pathway (RDC 945/2024) uses the same FDA package, with a target of about 4 months to first site activated.</p></div>
             </div>
           </div>
         </div>
@@ -964,21 +1027,21 @@
 
       <section id="briefs">
         <div class="wrap">
-          <div class="section-head" data-reveal>
-            <h2 class="title">Practical <em>briefs</em> for early-phase sponsors.</h2>
+          <div class="section-head">
+            <h2 class="title">Practical <em>briefs</em> for CNS sponsors.</h2>
             <p class="section-copy">Short operating guides for sponsors who are not ready for a full Study-Fit Brief yet.</p>
           </div>
           <div class="brief-grid">
-            <div class="brief-card" data-reveal><h3>Phase 1 <em>Budget Assumptions</em> Checklist</h3><p>Key assumptions that decide whether a fixed-scope Phase 1 package is realistic.</p><button class="btn secondary" data-open-modal>Download PDF</button></div>
-            <div class="brief-card" data-reveal data-stagger="1"><h3>What a <em>Fixed-Scope</em> Phase 1 Package Can and Cannot Include</h3><p>A plain-English boundary between CRO services, core systems, and pass-through costs.</p><button class="btn secondary" data-open-modal>Download PDF</button></div>
-            <div class="brief-card" data-reveal data-stagger="2"><h3>Early <em>CNS / Vaccine</em> Trial Startup Checklist</h3><p>Startup dependencies for biomarkers, imaging, immunogenicity sampling, and safety flow.</p><button class="btn secondary" data-open-modal>Download PDF</button></div>
+            <div class="brief-card"><h3>Phase 1 <em>Budget Assumptions</em> Checklist</h3><p>Key assumptions that decide whether a fixed-scope Phase 1 package is realistic.</p><button class="btn secondary" data-open-modal data-guide="Phase 1 Budget Assumptions Checklist">Request the PDF</button></div>
+            <div class="brief-card"><h3>What a <em>Fixed-Scope</em> Phase 1 Package Can and Cannot Include</h3><p>A plain-English boundary between CRO services, core systems, and pass-through costs.</p><button class="btn secondary" data-open-modal data-guide="What a Fixed-Scope Phase 1 Package Can and Cannot Include">Request the PDF</button></div>
+            <div class="brief-card"><h3><em>CNS</em> Trial Startup Checklist: US and Latin America</h3><p>Startup dependencies for raters, biomarkers, imaging, site selection, and safety flow.</p><button class="btn secondary" data-open-modal data-guide="CNS Trial Startup Checklist: US and Latin America">Request the PDF</button></div>
           </div>
         </div>
       </section>
 
       <section>
         <div class="wrap">
-          <div class="cta-panel" data-reveal>
+          <div class="cta-panel">
             <div>
               <h2>Find out if your <em>study</em> fits.</h2>
               <p>Send a short synopsis. Kindrial will identify the likely operating path, budget assumptions, major exclusions, and the first decisions needed to move toward an FDA-compliant trial.</p>
@@ -994,14 +1057,14 @@
         <div class="footer-grid">
           <div class="footer-brand">
             <a href="#top" class="brand"><span class="mark"></span><span>Kindrial</span></a>
-            <p>Phase 1 and early Phase 2a CRO services for emerging biotech sponsors that need credible execution, cost discipline, and clear operating visibility.</p>
+            <p>Phase 1 and Phase 2 CNS CRO services for emerging biotech sponsors that need credible execution, cost discipline, and clear operating visibility.</p>
           </div>
           <div class="footer-links">
             <a href="#offer">Offer</a>
             <a href="#solutions">Solutions</a>
             <a href="#workspace">Workspace</a>
             <a href="#team-model">Team</a>
-            <a href="#briefs">Briefs</a>
+            <a href="#brazil">Latin America</a>
             <a href="#faq">FAQ</a>
             <a href="#privacy">Privacy Policy</a>
             <a href="#cookies">Cookie Notice</a>
@@ -1020,7 +1083,7 @@
         </div>
         <div class="footer-bottom">
           <span>© 2026 Kindrial, Inc. · 2660 NE 192nd Ter., Miami, FL 33180 · hello@kindrial.com</span>
-          <span>Phase 1 &amp; early Phase 2a CRO · United States</span>
+          <span>Phase 1 &amp; Phase 2 CNS CRO · United States and Latin America</span>
         </div>
       </div>
     </footer>
@@ -1032,14 +1095,16 @@
       <h2 id="modalTitle">Request a <em>Study-Fit</em> Brief</h2>
       <p>Share high-level study details. For confidential materials, request a CDA first.</p>
       <form class="form-grid" id="studyForm" action="https://formsubmit.co/hello@kindrial.com" method="POST">
-        <input type="hidden" name="_subject" value="New Kindrial Study-Fit Brief request">
+        <input type="hidden" name="_subject" id="formSubject" value="New Kindrial Study-Fit Brief request">
+        <input type="hidden" name="requested_guide" id="requestedGuide" value="">
+        <div class="guide-note" id="guideNote" hidden></div>
         <input type="hidden" name="_template" value="table">
         <input type="hidden" name="_captcha" value="false">
         <input type="hidden" name="_next" value="https://www.kindrial.com/">
         <input type="text" name="_honey" autocomplete="off" tabindex="-1" style="display:none">
         <div class="field compact"><label for="name">Name</label><input id="name" name="name" type="text" autocomplete="name" required></div>
         <div class="field compact"><label for="email">Email</label><input id="email" name="email" type="email" autocomplete="email" required></div>
-        <div class="field"><label for="stage">Study stage</label><select id="stage" name="stage"><option>Phase 1</option><option>Early Phase 2a</option><option>Not sure</option></select></div>
+        <div class="field"><label for="stage">Study stage</label><select id="stage" name="stage"><option>Phase 1</option><option>Phase 2</option><option>Not sure</option></select></div>
         <div class="field"><label for="summary">Short synopsis</label><textarea id="summary" name="summary" placeholder="Indication, participant type, approximate N, site count, dose schedule, key procedures."></textarea></div>
         <div class="modal-actions">
           <button class="btn primary" type="submit" name="request_type" value="Study-Fit Brief request">Send request</button>
@@ -1128,6 +1193,16 @@
       revealEls.forEach(el => observer.observe(el));
     } else {
       revealEls.forEach(el => el.classList.add('visible'));
+    }
+
+    /* Mobile section menu */
+    const navToggle = document.querySelector('.nav-toggle');
+    const navLinks = document.getElementById('navLinks');
+    if (navToggle && navLinks) {
+      const setMenu = (open) => { navLinks.classList.toggle('open', open); navToggle.setAttribute('aria-expanded', open ? 'true' : 'false'); navToggle.textContent = open ? 'Close' : 'Menu'; };
+      navToggle.addEventListener('click', () => setMenu(!navLinks.classList.contains('open')));
+      navLinks.querySelectorAll('a').forEach(a => a.addEventListener('click', () => setMenu(false)));
+      document.addEventListener('keydown', e => { if (e.key === 'Escape') setMenu(false); });
     }
 
     const prefersReduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
@@ -1220,6 +1295,15 @@
         e.preventDefault();
         const id = btn.getAttribute('data-open-modal');
         const target = (id && document.getElementById(id)) || document.getElementById('studyModal');
+        if (target && target.id === 'studyModal') {
+          const g = btn.getAttribute('data-guide') || '';
+          const rg = document.getElementById('requestedGuide');
+          const gn = document.getElementById('guideNote');
+          const subj = document.getElementById('formSubject');
+          if (rg) rg.value = g;
+          if (subj) subj.value = g ? 'Kindrial guide request: ' + g : 'New Kindrial Study-Fit Brief request';
+          if (gn) { gn.textContent = g ? 'Guide requested: ' + g + '. We will email it to you.' : ''; gn.hidden = !g; }
+        }
         openModal(target);
       });
     });
